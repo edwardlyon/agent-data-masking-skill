@@ -1,0 +1,7 @@
+interface:
+  display_name: "Data Masking"
+  short_description: "Local reversible masking before cloud AI use"
+  default_prompt: "Use $data-masking to mask sensitive identifiers before sending this file to a cloud AI model."
+
+policy:
+  allow_implicit_invocation: true

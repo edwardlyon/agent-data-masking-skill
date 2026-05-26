@@ -1,0 +1,11 @@
+# Custom entities to mask, one per line.
+#
+# Lines beginning with # are comments and are ignored.
+# Put real organization names, person names, product names, project names, or other
+# domain-specific identifiers here only in your private/local working copy.
+#
+# Public example values:
+# Example Logistics Ltd.
+# Example Project Alpha
+# Zhang San
+# Li Si

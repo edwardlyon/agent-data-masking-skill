@@ -1,0 +1,6 @@
+name: data-masking
+version: 1.0.0
+description: "Local reversible masking before sending sensitive files to cloud AI models."
+author: "Community"
+hooks:
+  - on_session_start

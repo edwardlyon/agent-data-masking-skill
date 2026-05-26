@@ -1,0 +1,15 @@
+# Local data-masking state
+data-masking/scripts/workspace.salt
+*.restore_log.json
+*.checkpoint.json
+mapping_*.json
+mappings/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local sensitive samples and temporary work
+samples/private/
+tmp/
+.env
